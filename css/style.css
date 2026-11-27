@@ -1,0 +1,156 @@
+body{   
+     background-color: rgb(54, 56, 56);
+    color: rgb(54, 56, 56)}
+
+    .tarjeta {
+  display: flex; /* fila */
+  gap: 30px;
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 30px;
+  background: rgb(112, 109, 109);
+  border-radius: 50px 150px 50px 50px ;
+  box-shadow: 3px 3px 5px 10px   rgba(110, 176, 170, 0.1);
+    }
+
+.col-foto img {
+  width: 250px;
+  border-radius: 50%;
+  box-shadow: 3px 3px 1px 10px   rgba(137, 228, 220, 0.1);
+}
+
+.col-info {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.tecnologias{
+
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+.tecnologias li{
+
+    background: rgb(45, 141, 175);
+    color: rgb(64, 73, 73);
+    padding: 4px 12px;
+    border-radius: 20px;
+   transition: background-color 0.3s ease, transform 0.3s ease, color 0.3s ease;
+
+}
+ h3{
+
+    background: rgb(30, 134, 172);
+    color: rgb(72, 76, 76);
+    padding: 4px 12px;
+    border-radius: 20px; 
+    
+}
+
+h3:hover{
+
+background: rgb(44, 188, 201);
+ color:rgb(54, 69, 69);
+    transform:translateX(10px);
+    cursor: poiner;
+
+}
+h4{
+   background: rgb(30, 134, 172);
+    color: rgb(72, 76, 76);
+    padding: 4px 12px;
+    border-radius: 20px; 
+    font-family:"Merienda", cursive ;
+        text-align: center;
+}
+h4:hover{
+    background: rgb(44, 188, 201);
+ color:rgb(54, 69, 69);
+    transform:translateX(10px);
+    cursor: poiner;
+
+ }
+ .tecnologias li{
+     background: rgb(30, 134, 172);
+    color: rgb(72, 76, 76);
+    padding: 4px 12px;
+    border-radius: 20px; 
+ }
+
+.tecnologias li:hover{
+
+    background: rgb(86, 66, 134);
+    color:rgb(47, 52, 52);
+    transform:translateX(10px);
+    cursor: poiner;
+
+}
+
+.tittle-redes{
+        display: flex;
+        flex-direction: row;
+        list-style: none;
+        
+
+    }
+
+.tittle-redes a{
+     
+     margin: 50px auto;
+ background: rgb(30, 134, 172);
+    color: rgb(72, 76, 76);
+    padding: 4px 12px;
+    border-radius: 20px; 
+
+}
+.tittle-redes a:hover{
+
+ background: rgb(44, 188, 201);
+ color:rgb(54, 69, 69);
+    transform:translateX(10px);
+    cursor: pointer;
+
+}
+
+
+
+
+img{
+    width:65%;
+    height: 75%;
+    border-radius: 40px 40px 40px 100px;
+    display: block;
+    margin: 0 auto;}
+    
+    p{
+        font-family:"Merienda", cursive ;
+        text-align: center;
+    }
+    h1{
+        font-family:"Merienda", cursive ;
+        text-align: center;
+    }
+    h3{
+        
+         font-family:"Merienda", cursive ;
+         text-align: center;
+    }
+    ul{
+        font-family:"Merienda", cursive ;
+        text-align: center;
+    }
+    li{
+        width: fit-content;
+        margin: 0 auto;
+        padding-left: 25px ;
+        text-align: left;
+
+    }
+    li{
+        
+        margin-bottom: 8px;
+    }
+
+
